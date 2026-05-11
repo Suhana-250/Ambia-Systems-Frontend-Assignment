@@ -5,7 +5,7 @@ export default function Home() {
     <div className="flex flex-col items-center justify-center bg-black font-sans sm:items-start">
       <main className="flex w-full flex-col items-center justify-between px-16 py-20 sm:items-start">
         <Image src={logo} width = {182} height={129} alt="logo"/>
-          <h1 className="mx-auto max-w-full text-center text-[2.5rem] lg:text-[5rem] text-black dark:text-zinc-50">
+          <h1 className="mx-auto max-w-full text-center text-[2.5rem] lg:text-[5rem] text-white">
             Welcome to Ambia Systems
           </h1>
           <p className="mx-auto mt-[2rem] max-w-full text-center text-medium text-[2rem] lg:text-[3.5rem] bg-gradient-to-r from-[#3B1ECC] via-[#7D63FF] to-[#8BC2ED] bg-clip-text text-transparent">
